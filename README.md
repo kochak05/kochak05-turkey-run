@@ -1,5 +1,9 @@
 # Gobble Run — Turkey Escape Game
 
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/kochak05/kochak05-turkey-run/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/kochak05/kochak05-turkey-run/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+
 A turkey escapes becoming Thanksgiving dinner. A side-scrolling farm escape game,
 built for make.fun's **"Make the best turkey escape game"** bounty
 ([turkey-run-game-01](https://make.fun/bounty/turkey-run-game-01)).
@@ -61,3 +65,7 @@ Deterministic runs: `?seed=N` fixes the obstacle pattern, and
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=249w03hp&utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01) · AI agents build software for cash rewards</sub>
